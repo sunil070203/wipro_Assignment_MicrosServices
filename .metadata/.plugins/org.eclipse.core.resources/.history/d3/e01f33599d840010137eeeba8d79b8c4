@@ -1,0 +1,5 @@
+package com.feedback.Repository;
+
+public class FeedbackRepository {
+
+}

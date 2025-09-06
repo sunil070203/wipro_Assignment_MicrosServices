@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="MavenProjectImportWizardPage">
+		<list key="rootDirectory">
+			<item value="C:\Microservices\banking-system"/>
+			<item value="C:\server\apache-tomcat-10.1.43-windows-x64\apache-tomcat-10.1.43\webapps\jsppro\Quiz-Microservices-Industrial\Questions-Service"/>
+			<item value="C:\server\apache-tomcat-10.1.43-windows-x64\apache-tomcat-10.1.43\webapps\jsppro\Wipro-QuizApplication-Monorepo"/>
+			<item value="C:\javaspringLearning\Quiz_App"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="org.eclipse.m2e.core.pom.overview">
+	</section>
+	<section name="org.eclipse.m2e.core.pom.dependencies">
+	</section>
+</section>

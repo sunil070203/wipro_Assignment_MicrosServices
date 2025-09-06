@@ -1,0 +1,18 @@
+spring.application.name=ToDoList-App
+server.port=8087
+
+spring.datasource.url=jdbc:mysql://localhost:3306/ToDoTask_db?useSSL=false&serverTimezone=UTC
+spring.datasource.username=root
+spring.datasource.password=ROOT
+
+
+
+
+
+# ================================
+# JPA / Hibernate 
+# ================================
+spring.jpa.hibernate.ddl-auto=create
+spring.jpa.database-platform=org.hibernate.dialect.MySQLDialect
+spring.jpa.show-sql=true
+spring.jpa.properties.hibernate.format_sql=true
